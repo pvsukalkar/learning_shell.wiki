@@ -1,0 +1,1 @@
+This is my attempt to learn shell scripting by writing around 15-20 shell scripts in a month. I am trying to cover as many topics from wide ranges as possible so as to learn maximum concepts in minimum scripts. 
